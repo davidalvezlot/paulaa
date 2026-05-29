@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Evidencias</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f5f5f5;
+    color:#2d2d2d;
+}
+
+
+
+#evidencias{
+    width:100%;
+    min-height:100vh;
+    padding:100px 8%;
+    background:#f5f5f5;
+}
+
+
+
+.titulo{
+    text-align:center;
+    font-size:60px;
+    color:#2d2d2d;
+    margin-bottom:15px;
+    font-family:'Abril Fatface', cursive;
+}
+
+.subtitulo{
+    text-align:center;
+    font-size:20px;
+    color:#555;
+    margin-bottom:60px;
+    line-height:1.6;
+}
+
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+
+
+
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    display:block;
+}
+
+
+
+.descripcion{
+    padding:18px;
+    text-align:center;
+    font-size:17px;
+    color:#444;
+    font-weight:500;
+}
+
+
+
+.video-titulo{
+    text-align:center;
+    font-size:45px;
+    margin-top:90px;
+    margin-bottom:35px;
+    font-family:'Abril Fatface', cursive;
+    color:#2d2d2d;
+}
+
+.video-contenedor{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+}
+
+.video-contenedor video{
+    width:85%;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    outline:none;
+}
+
+
+
+
+
+
+@media(max-width:768px){
+
+    .titulo{
+        font-size:40px;
+    }
+
+    .subtitulo{
+        font-size:16px;
+    }
+
+    .video-titulo{
+        font-size:32px;
+    }
+
+    .video-contenedor video{
+        width:100%;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+
+
+<section id="evidencias">
+
+    <h1 class="titulo">Evidencias</h1>
+
+    <p class="subtitulo">
+        Evidencias visuales del desarrollo y realización del proyecto
+    </p>
+
+
+    <div class="galeria">
+
+
+        <div class="card">
+
+            <img src="foto1.jpeg" alt="Primera evidencia del proyecto">
+
+            <div class="descripcion">
+                Evidencia 1 del desarrollo del proyecto.
+            </div>
+
+        </div>
+
+       
+        <div class="card">
+
+            <img src="foto2.jpeg" alt="Segunda evidencia del proyecto">
+
+            <div class="descripcion">
+                Evidencia 2 del desarrollo del proyecto.
+            </div>
+
+        </div>
+      
+
+        <div class="card">
+
+            <img src="foto3.jpeg" alt="Tercera evidencia del proyecto">
+
+            <div class="descripcion">
+                Evidencia 3 del desarrollo del proyecto.
+            </div>
+
+        </div>
+
+    
+
+        <div class="card">
+
+            <img src="foto 4.jpeg" alt="Cuarta evidencia del proyecto">
+
+            <div class="descripcion">
+                Evidencia 4 del desarrollo del proyecto.
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+    <h2 class="video-titulo">Video del Proyecto</h2>
+
+    <div class="video-contenedor">
+
+        <video controls aria-label="Video del proyecto">
+
+            <source src="video.mp4" type="video/mp4">
+
+        </video>
+
+    </div>
+
+</section>
+
+
+
+
+</body>
+</html>

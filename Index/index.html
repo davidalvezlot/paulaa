@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Open Sans;
+}
+nav{
+    position: fixed;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    font-size: 20px;
+}
+body{
+    background-image: url(FONDO.png);
+    background-size: cover;
+}
+.horizontal{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+.horizontal >li > a{
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+.horizontal > li:hover{
+    background-color: gray;
+}
+.vertical{
+    position:absolute;
+    display: none;
+    width: 200px;
+    background-color: rgb(0,0,0,.5);
+}
+.horizontal li:hover .vertical{
+    display: block;
+}
+.vertical li:hover{
+    background-color: black;
+}
+.vertical li a{
+    display: block;
+    color: white;
+    padding: 15px 15px 15px 20px;
+    text-decoration: none;
+}
+ </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú despegable</title>
+    
+</head>
+<body>
+   
+    <nav> 
+        <ul class="horizontal">
+            <li><a href="intro.html">Introducción</a>
+            <li>
+                <a href="">Objetivo</a>
+                <ul class="vertical">
+                    <li><a href="objetivo.html">Objetivo de la practica </a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="">Evidencias</a>
+                <ul class="vertical">
+                    <li><a href="evide.html">Producto y evidencias</a></li>
+                </ul>
+            </li>
+            <li><a href="conclu.html">Conclusiones</a></li>
+
+        </ul>
+    </nav>
+    
+   
+</body>
+</html>
